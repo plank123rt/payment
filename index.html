@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Details - Vikrant Mahesh</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Roboto+Mono:wght@400;500&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            margin: 0;
+            padding: 20px;
+            color: #1e2937;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(90deg, #3b82f6, #1e40af);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        
+        .header p {
+            margin: 8px 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .qr-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+        
+        .qr-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            text-align: center;
+            width: 280px;
+            transition: transform 0.2s;
+        }
+        
+        .qr-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .qr-card img {
+            width: 220px;
+            height: 220px;
+            border-radius: 12px;
+            border: 6px solid #f1f5f9;
+            margin-bottom: 15px;
+        }
+        
+        .qr-label {
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 4px;
+            font-size: 1.1rem;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1e2937;
+            margin: 35px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3b82f6;
+        }
+        
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 18px;
+            background: #f8fafc;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            transition: all 0.2s;
+        }
+        
+        .detail-row:hover {
+            background: #f1f5f9;
+        }
+        
+        .detail-label {
+            font-weight: 500;
+            color: #64748b;
+            min-width: 220px;
+        }
+        
+        .detail-value {
+            font-family: 'Roboto Mono', monospace;
+            font-weight: 500;
+            color: #1e2937;
+            word-break: break-all;
+        }
+        
+        .copy-btn {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .copy-btn:hover {
+            background: #2563eb;
+            transform: scale(1.05);
+        }
+        
+        .copy-btn.copied {
+            background: #10b981;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8fafc;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+        
+        .note {
+            background: #fef3c7;
+            border-left: 5px solid #f59e0b;
+            padding: 18px;
+            border-radius: 12px;
+            margin: 30px 0;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💸 Payment Details</h1>
+            <p>Vikrant Mahesh</p>
+        </div>
+        
+        <div class="content">
+            <!-- QR Codes -->
+            <h2 class="section-title">📱 Scan to Pay via UPI</h2>
+            <div class="qr-section">
+                <!-- Google Pay QR -->
+                <div class="qr-card">
+                    <div class="qr-label">Google Pay</div>
+<grok-card data-id="cJ0Pj" data-type="generated_image_card" data-plain-type="render_file"  data-arg-file_path="%2Fhome%2Fworkdir%2Fattachments%2FGooglePay_QR%202.png" ></grok-card>
+                    <p style="margin-top: 12px; font-size: 0.9rem; color: #64748b;">formless.silence.empty@okicici</p>
+                </div>
+                
+                <!-- PhonePe QR -->
+                <div class="qr-card">
+                    <div class="qr-label">PhonePe</div>
+<grok-card data-id="R2eZM" data-type="generated_image_card" data-plain-type="render_file"  data-arg-file_path="%2Fhome%2Fworkdir%2Fattachments%2FIMG_7C773CEE650A-1.jpeg" ></grok-card>
+                    <p style="margin-top: 12px; font-size: 0.9rem; color: #64748b;">7899660824@ybl</p>
+                </div>
+                
+                <!-- Paytm QR -->
+                <div class="qr-card">
+                    <div class="qr-label">Paytm</div>
+<grok-card data-id="R8orJ" data-type="generated_image_card" data-plain-type="render_file"  data-arg-file_path="%2Fhome%2Fworkdir%2Fattachments%2FIMG_6379.JPG" ></grok-card>
+                    <p style="margin-top: 12px; font-size: 0.9rem; color: #64748b;">7899660824@ptyes</p>
+                </div>
+            </div>
+            
+            <div class="note">
+                <strong>Note:</strong> You may use any preferred UPI application such as PhonePe, Google Pay, Paytm or direct bank transfer.
+            </div>
+            
+            <!-- UPI Details -->
+            <h2 class="section-title">🔗 UPI IDs</h2>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Founder UPI ID (Google Pay)</span><br>
+                    <span class="detail-value">formless.silence.empty@okicici</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, 'formless.silence.empty@okicici')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">PhonePe UPI</span><br>
+                    <span class="detail-value">7899660824@ybl</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, '7899660824@ybl')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Paytm UPI</span><br>
+                    <span class="detail-value">7899660824@ptyes</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, '7899660824@ptyes')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Mobile Number (UPI-linked)</span><br>
+                    <span class="detail-value">7899660824</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, '7899660824')">📋 Copy</button>
+            </div>
+            
+            <!-- Bank Details -->
+            <h2 class="section-title">🏦 Bank Account Details</h2>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Account Holder Name</span><br>
+                    <span class="detail-value">VIKRANT MAHESH</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, 'VIKRANT MAHESH')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Bank Name</span><br>
+                    <span class="detail-value">ICICI Bank</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, 'ICICI Bank')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">Account Number</span><br>
+                    <span class="detail-value">231701506682</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, '231701506682')">📋 Copy</button>
+            </div>
+            
+            <div class="detail-row">
+                <div>
+                    <span class="detail-label">IFSC Code</span><br>
+                    <span class="detail-value">ICIC0002317</span>
+                </div>
+                <button class="copy-btn" onclick="copyText(this, 'ICIC0002317')">📋 Copy</button>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Thank you for your support ❤️</p>
+            <p style="margin-top: 8px; font-size: 0.85rem;">Please double-check the details before transferring.</p>
+        </div>
+    </div>
+
+    <script>
+        function copyText(btn, text) {
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = btn.innerHTML;
+                btn.classList.add('copied');
+                btn.innerHTML = '✅ Copied!';
+                
+                setTimeout(() => {
+                    btn.classList.remove('copied');
+                    btn.innerHTML = originalText;
+                }, 2000);
+            });
+        }
+        
+        // Add keyboard shortcut hint
+        console.log('%c💡 Tip: Click the Copy buttons to quickly copy payment details', 'color: #3b82f6; font-family: monospace');
+    </script>
+</body>
+</html>
